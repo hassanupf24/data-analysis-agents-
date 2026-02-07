@@ -1,0 +1,17 @@
+# Visualization Recommendation & Validation Agent
+# Python dependencies
+
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.21.0
+pydantic>=2.0.0
+
+# Optional: For Excel support
+openpyxl>=3.0.0
+
+# Optional: For Parquet support
+pyarrow>=10.0.0
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0

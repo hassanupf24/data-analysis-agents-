@@ -1,0 +1,18 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+pydantic>=2.0.0
+
+# File format support
+openpyxl>=3.1.0      # Excel support
+pyarrow>=14.0.0      # Parquet support
+
+# Statistical utilities
+scipy>=1.11.0        # For robust statistics
+
+# CLI
+click>=8.1.0
+
+# Development (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0

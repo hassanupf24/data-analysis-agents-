@@ -1,0 +1,210 @@
+{
+  "dataset_name": "Test User Data",
+  "generated_at": "2026-02-04T02:13:27.147281",
+  "row_count": 100,
+  "column_count": 9,
+  "memory_usage_kb": 30.57,
+  "columns": {
+    "user_id": {
+      "name": "user_id",
+      "primary_type": "ID (Integer)",
+      "python_dtype": "int64",
+      "total_count": 100,
+      "null_count": 0,
+      "null_ratio": 0.0,
+      "unique_count": 100,
+      "unique_ratio": 1.0,
+      "is_unique": true,
+      "min_value": null,
+      "max_value": null,
+      "mean_value": null,
+      "median_value": null,
+      "mode_value": null,
+      "top_frequent_values": null,
+      "warnings": [],
+      "uncertainty_notes": []
+    },
+    "score": {
+      "name": "score",
+      "primary_type": "Numerical",
+      "python_dtype": "float64",
+      "total_count": 100,
+      "null_count": 6,
+      "null_ratio": 0.06,
+      "unique_count": 94,
+      "unique_ratio": 1.0,
+      "is_unique": false,
+      "min_value": 1.381882271559995,
+      "max_value": 75.92629141977729,
+      "mean_value": 47.39225278305672,
+      "median_value": 50.40372665935573,
+      "mode_value": null,
+      "top_frequent_values": null,
+      "warnings": [],
+      "uncertainty_notes": []
+    },
+    "status": {
+      "name": "status",
+      "primary_type": "Categorical",
+      "python_dtype": "object",
+      "total_count": 100,
+      "null_count": 1,
+      "null_ratio": 0.01,
+      "unique_count": 3,
+      "unique_ratio": 0.0303,
+      "is_unique": false,
+      "min_value": null,
+      "max_value": null,
+      "mean_value": null,
+      "median_value": null,
+      "mode_value": null,
+      "top_frequent_values": {
+        "Pending": 36,
+        "Active": 35,
+        "Inactive": 28
+      },
+      "warnings": [],
+      "uncertainty_notes": []
+    },
+    "signup_date": {
+      "name": "signup_date",
+      "primary_type": "Datetime",
+      "python_dtype": "datetime64[ns]",
+      "total_count": 100,
+      "null_count": 0,
+      "null_ratio": 0.0,
+      "unique_count": 100,
+      "unique_ratio": 1.0,
+      "is_unique": true,
+      "min_value": "2023-01-01 00:00:00",
+      "max_value": "2023-04-10 00:00:00",
+      "mean_value": null,
+      "median_value": null,
+      "mode_value": null,
+      "top_frequent_values": null,
+      "warnings": [],
+      "uncertainty_notes": []
+    },
+    "legacy_id": {
+      "name": "legacy_id",
+      "primary_type": "ID (String)",
+      "python_dtype": "object",
+      "total_count": 100,
+      "null_count": 0,
+      "null_ratio": 0.0,
+      "unique_count": 100,
+      "unique_ratio": 1.0,
+      "is_unique": true,
+      "min_value": null,
+      "max_value": null,
+      "mean_value": null,
+      "median_value": null,
+      "mode_value": null,
+      "top_frequent_values": null,
+      "warnings": [],
+      "uncertainty_notes": []
+    },
+    "mixed_col": {
+      "name": "mixed_col",
+      "primary_type": "Mixed",
+      "python_dtype": "object",
+      "total_count": 100,
+      "null_count": 0,
+      "null_ratio": 0.0,
+      "unique_count": 4,
+      "unique_ratio": 0.04,
+      "is_unique": false,
+      "min_value": null,
+      "max_value": null,
+      "mean_value": null,
+      "median_value": null,
+      "mode_value": null,
+      "top_frequent_values": {
+        "1": 25,
+        "two": 25,
+        "3": 25,
+        "four": 25
+      },
+      "warnings": [
+        "Mixed types detected: ['int', 'str']"
+      ],
+      "uncertainty_notes": []
+    },
+    "constant_col": {
+      "name": "constant_col",
+      "primary_type": "Categorical",
+      "python_dtype": "object",
+      "total_count": 100,
+      "null_count": 0,
+      "null_ratio": 0.0,
+      "unique_count": 1,
+      "unique_ratio": 0.01,
+      "is_unique": false,
+      "min_value": null,
+      "max_value": null,
+      "mean_value": null,
+      "median_value": null,
+      "mode_value": null,
+      "top_frequent_values": {
+        "fixed": 100
+      },
+      "warnings": [
+        "Constant value"
+      ],
+      "uncertainty_notes": []
+    },
+    "empty_col": {
+      "name": "empty_col",
+      "primary_type": "Empty",
+      "python_dtype": "object",
+      "total_count": 100,
+      "null_count": 100,
+      "null_ratio": 1.0,
+      "unique_count": 0,
+      "unique_ratio": 0.0,
+      "is_unique": false,
+      "min_value": null,
+      "max_value": null,
+      "mean_value": null,
+      "median_value": null,
+      "mode_value": null,
+      "top_frequent_values": null,
+      "warnings": [
+        "All values are null"
+      ],
+      "uncertainty_notes": []
+    },
+    "date_string": {
+      "name": "date_string",
+      "primary_type": "Datetime (String parsed)",
+      "python_dtype": "object",
+      "total_count": 100,
+      "null_count": 0,
+      "null_ratio": 0.0,
+      "unique_count": 2,
+      "unique_ratio": 0.02,
+      "is_unique": false,
+      "min_value": null,
+      "max_value": null,
+      "mean_value": null,
+      "median_value": null,
+      "mode_value": null,
+      "top_frequent_values": null,
+      "warnings": [],
+      "uncertainty_notes": [
+        "Inferred datetime from strings; verify format consistency."
+      ]
+    }
+  },
+  "primary_key_candidates": [
+    "user_id",
+    "signup_date",
+    "legacy_id"
+  ],
+  "ambiguous_columns": [
+    "mixed_col",
+    "constant_col",
+    "empty_col"
+  ],
+  "overview_summary": "Dataset contains 100 rows and 9 columns. Potential primary keys identified: user_id, signup_date, legacy_id. WARNING: 3 columns require attention due to ambiguity (mixed_col, constant_col, empty_col)."
+}

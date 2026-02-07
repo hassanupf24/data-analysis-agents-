@@ -1,0 +1,70 @@
+{
+  "request_id": "cli-example-001",
+  "dataset_description": "Sales data from 2023",
+  "sample_size": 5000,
+  "data_collection_method": "Transaction records",
+  "claims": [
+    {
+      "claim_id": "c1",
+      "claim_text": "Average order value increased by 15% compared to the previous year.",
+      "source": "Annual Report"
+    },
+    {
+      "claim_id": "c2",
+      "claim_text": "Customer acquisition cost decreased significantly due to the new marketing strategy.",
+      "source": "Marketing Analysis"
+    },
+    {
+      "claim_id": "c3",
+      "claim_text": "There is a strong correlation between promotional emails and purchase behavior.",
+      "source": "Email Campaign Report"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "e1",
+      "evidence_type": "descriptive_statistic",
+      "description": "Average order value comparison",
+      "related_claim_ids": ["c1"],
+      "descriptive": {
+        "metric_name": "average_order_value",
+        "value": 85.50,
+        "unit": "USD",
+        "comparison_value": 74.35,
+        "comparison_scope": "Previous year"
+      }
+    },
+    {
+      "evidence_id": "e2",
+      "evidence_type": "statistical_test",
+      "description": "T-test comparing AOV between years",
+      "related_claim_ids": ["c1"],
+      "statistical": {
+        "test_name": "Independent t-test",
+        "statistic_value": 3.8,
+        "p_value": 0.003,
+        "effect_size": 0.45,
+        "sample_size": 1000
+      }
+    },
+    {
+      "evidence_id": "e3",
+      "evidence_type": "correlation_analysis",
+      "description": "Correlation between emails sent and purchases",
+      "related_claim_ids": ["c3"],
+      "correlation": {
+        "variable_1": "emails_sent",
+        "variable_2": "purchases",
+        "correlation_coefficient": 0.68,
+        "correlation_type": "pearson",
+        "p_value": 0.001,
+        "sample_size": 500
+      }
+    }
+  ],
+  "config": {
+    "strict_mode": true,
+    "require_statistical_significance": true,
+    "default_alpha": 0.05
+  }
+}

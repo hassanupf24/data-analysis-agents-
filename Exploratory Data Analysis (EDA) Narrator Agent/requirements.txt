@@ -1,0 +1,16 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+pydantic>=2.0.0
+
+# File format support
+openpyxl>=3.1.0    # Excel (.xlsx, .xls)
+pyarrow>=12.0.0    # Parquet
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+# black>=23.0.0
+# isort>=5.12.0
+# mypy>=1.0.0

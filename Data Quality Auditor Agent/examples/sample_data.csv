@@ -1,0 +1,33 @@
+customer_id,name,email,age,income,category,score,signup_date,notes
+1,Alice Smith,alice@example.com,28,52000.50,Premium,85.5,2023-01-15,First customer
+2,Bob Johnson,bob@example.com,35,65000.00,Standard,72.3,2023-01-16,
+3,Charlie Brown,,42,48000.00,Premium,91.2,2023-01-17,VIP
+4,Diana Ross,diana@example.com,31,55000.75,Standard,68.9,2023-01-18,
+5,Eve Wilson,eve@example.com,29,150000.00,Premium,88.1,2023-01-19,High earner outlier
+6,Frank Miller,frank@example.com,45,,Standard,79.4,2023-01-20,Missing income
+7,Grace Lee,grace@example.com,38,62000.00,Premium,,2023-01-21,Missing score
+8,Henry Ford,henry@example.com,52,71000.25,Standard,65.7,2023-01-22,
+9,Ivy Chen,,27,43000.00,Basic,82.6,2023-01-23,Missing email
+10,Jack Black,jack@example.com,33,58000.00,Premium,76.8,2023-01-24,
+11,Kate White,kate@example.com,41,67000.00,Standard,89.2,2023-01-25,
+12,Leo King,leo@example.com,36,5000.00,Premium,71.5,2023-01-26,Low income outlier
+13,Mary Queen,mary@example.com,29,54000.00,Basic,84.3,2023-01-27,
+14,Nick Stone,nick@example.com,47,72000.00,Standard,77.9,2023-01-28,
+15,Olivia Park,olivia@example.com,34,59000.00,Premium,92.1,2023-01-29,
+16,Peter Pan,peter@example.com,25,41000.00,Basic,69.4,2023-01-30,
+17,Quinn Fox,quinn@example.com,39,64000.00,Standard,81.7,2023-01-31,
+18,Rose Gold,rose@example.com,43,68000.00,Premium,86.5,2023-02-01,
+19,Sam Smith,sam@example.com,31,53000.00,Basic,73.2,2023-02-02,
+20,Tom Hardy,tom@example.com,48,75000.00,Standard,78.6,2023-02-03,
+1,Alice Smith,alice@example.com,28,52000.50,Premium,85.5,2023-01-15,First customer
+2,Bob Johnson,bob@example.com,35,65000.00,Standard,72.3,2023-01-16,
+21,Uma Thurman,uma@example.com,37,61000.00,Premium,87.9,2023-02-04,
+22,Victor Hugo,victor@example.com,55,79000.00,Standard,74.1,2023-02-05,
+23,Wendy Darling,,30,49000.00,Basic,80.3,2023-02-06,Missing email
+24,Xavier Prof,xavier@example.com,150,82000.00,Premium,91.5,2023-02-07,Age outlier
+25,Yara Night,yara@example.com,32,56000.00,Standard,76.2,2023-02-08,
+26,Zack Attack,zack@example.com,26,44000.00,Basic,69.8,2023-02-09,
+27,Amy Adams,amy@example.com,33,57000.00,Premium,83.4,2023-02-10,
+28,Brian Cox,,40,66000.00,Standard,75.9,2023-02-11,Missing email
+29,Cathy Bates,cathy@example.com,46,70000.00,Premium,88.7,2023-02-12,
+30,Dennis Quaid,dennis@example.com,51,1.50,Basic,72.1,2023-02-13,Extreme income outlier
